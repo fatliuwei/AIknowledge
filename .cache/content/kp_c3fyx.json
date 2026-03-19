@@ -1,0 +1,58 @@
+{
+  "key": "kp_c3fyx",
+  "knowledgePoint": "三角形",
+  "content": {
+    "explanation": "三角形是由三条边和三个角组成的几何图形。三角形的内角和为180°。根据边长和角度，三角形可以分为等边三角形、等腰三角形、不等边三角形等。",
+    "interactiveType": "slider",
+    "component": "GeometryCanvas",
+    "props": {
+      "shapeType": "triangle",
+      "videoUrl": "https://www.youtube.com/watch?v=example",
+      "videoMarkers": [
+        {
+          "time": 30,
+          "title": "三角形定义",
+          "description": "什么是三角形"
+        },
+        {
+          "time": 90,
+          "title": "三角形分类",
+          "description": "不同类型的三角形"
+        },
+        {
+          "time": 150,
+          "title": "三角形性质",
+          "description": "三角形的重要性质"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "1",
+        "question": "三角形的内角和是多少度？",
+        "options": [
+          {
+            "id": "A",
+            "text": "90°",
+            "isCorrect": false
+          },
+          {
+            "id": "B",
+            "text": "180°",
+            "isCorrect": true
+          },
+          {
+            "id": "C",
+            "text": "360°",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "三角形的内角和总是180°，这是三角形的基本性质。"
+      }
+    ]
+  },
+  "createdAt": "2026-03-19T08:49:32.469Z",
+  "updatedAt": "2026-03-19T08:49:32.469Z",
+  "hitCount": 2,
+  "lastAccessedAt": "2026-03-19T08:49:32.540Z"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "user_1773818437211_109eb0e4",
+  "email": "brunaisler564@gmail.com",
+  "username": "老六",
+  "passwordHash": "682f582ef432b517d2f4417ff1e63e73ce8de2ffa97f27bfe593ac8d930cc97c16baca054233e9467aac779f9555dcad58f8a602de33fe2a110a040d092b0b35",
+  "salt": "aced33149e8495c99842839507a5e8ce",
+  "grade": "小学3年级",
+  "createdAt": "2026-03-18T07:20:37.211Z",
+  "updatedAt": "2026-03-18T07:20:37.211Z",
+  "learningStats": {
+    "totalTopics": 0,
+    "totalTime": 0,
+    "completedSteps": 0,
+    "correctAnswers": 0,
+    "totalAnswers": 0
+  },
+  "lastLoginAt": "2026-03-18T09:15:25.771Z"
+}

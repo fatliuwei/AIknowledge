@@ -1,0 +1,41 @@
+{
+  "key": "kp_h8jt2v",
+  "knowledgePoint": "牛顿第一定律",
+  "content": {
+    "explanation": "牛顿第一定律（惯性定律）：物体在没有外力作用时，将保持静止或匀速直线运动状态。这就是惯性。",
+    "interactiveType": "animation",
+    "component": "AnimationDemo",
+    "props": {
+      "explanation": "牛顿第一定律说明物体具有惯性，没有外力时保持原有运动状态。",
+      "animationType": "default"
+    },
+    "questions": [
+      {
+        "id": "1",
+        "question": "以下哪个现象可以用牛顿第一定律解释？",
+        "options": [
+          {
+            "id": "A",
+            "text": "汽车刹车时人向前倾",
+            "isCorrect": true
+          },
+          {
+            "id": "B",
+            "text": "苹果从树上掉落",
+            "isCorrect": false
+          },
+          {
+            "id": "C",
+            "text": "水往低处流",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "汽车刹车时，人的身体由于惯性继续保持向前运动，所以会向前倾。"
+      }
+    ]
+  },
+  "createdAt": "2026-03-18T09:32:11.733Z",
+  "updatedAt": "2026-03-18T09:32:11.733Z",
+  "hitCount": 0,
+  "lastAccessedAt": "2026-03-18T09:32:11.733Z"
+}

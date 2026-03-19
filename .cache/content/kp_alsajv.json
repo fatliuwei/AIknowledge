@@ -1,0 +1,41 @@
+{
+  "key": "kp_alsajv",
+  "knowledgePoint": "光合作用",
+  "content": {
+    "explanation": "光合作用是绿色植物利用阳光、二氧化碳和水，在叶绿体中制造有机物并释放氧气的过程。方程式：CO₂ + H₂O → (光/叶绿体) → 有机物 + O₂",
+    "interactiveType": "animation",
+    "component": "AnimationDemo",
+    "props": {
+      "explanation": "光合作用是绿色植物利用阳光、二氧化碳和水制造有机物并释放氧气的过程。",
+      "animationType": "photosynthesis"
+    },
+    "questions": [
+      {
+        "id": "1",
+        "question": "光合作用的原料不包括以下哪个？",
+        "options": [
+          {
+            "id": "A",
+            "text": "二氧化碳",
+            "isCorrect": false
+          },
+          {
+            "id": "B",
+            "text": "水",
+            "isCorrect": false
+          },
+          {
+            "id": "C",
+            "text": "氧气",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "氧气是光合作用的产物，不是原料。原料是二氧化碳和水。"
+      }
+    ]
+  },
+  "createdAt": "2026-03-18T06:04:38.412Z",
+  "updatedAt": "2026-03-18T06:04:38.412Z",
+  "hitCount": 2,
+  "lastAccessedAt": "2026-03-18T11:50:23.416Z"
+}

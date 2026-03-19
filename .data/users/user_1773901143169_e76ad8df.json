@@ -1,0 +1,17 @@
+{
+  "id": "user_1773901143169_e76ad8df",
+  "email": "fatliuwei@163.com",
+  "username": "老六",
+  "passwordHash": "7a0771ded21215a3bac5f8572b0519542087b3e1c7c4a8bc216d5a650536b2bbf62a2f86351a3c0af65136ce4962e18448bc28a9d69b850fbd09701b7212d0f9",
+  "salt": "971d57496b598667bdcc7a257ede9c1a",
+  "grade": "",
+  "createdAt": "2026-03-19T06:19:03.169Z",
+  "updatedAt": "2026-03-19T06:19:03.169Z",
+  "learningStats": {
+    "totalTopics": 0,
+    "totalTime": 0,
+    "completedSteps": 0,
+    "correctAnswers": 0,
+    "totalAnswers": 0
+  }
+}

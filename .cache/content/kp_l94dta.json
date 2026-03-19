@@ -1,0 +1,46 @@
+{
+  "key": "kp_l94dta",
+  "knowledgePoint": "圆的面积公式",
+  "content": {
+    "explanation": "圆的面积公式是：面积 = π × 半径²（S = πr²）。其中 π（圆周率）约等于 3.14，r 是圆的半径。",
+    "interactiveType": "slider",
+    "component": "SliderInteract",
+    "props": {
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "defaultValue": 3,
+      "label": "半径",
+      "formula": "π × r²",
+      "unit": ""
+    },
+    "questions": [
+      {
+        "id": "1",
+        "question": "半径为 3 的圆，面积是多少？（π取3.14）",
+        "options": [
+          {
+            "id": "A",
+            "text": "9.42",
+            "isCorrect": false
+          },
+          {
+            "id": "B",
+            "text": "28.26",
+            "isCorrect": true
+          },
+          {
+            "id": "C",
+            "text": "18.84",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "面积 = π × 3² = 3.14 × 9 = 28.26"
+      }
+    ]
+  },
+  "createdAt": "2026-03-19T01:33:15.587Z",
+  "updatedAt": "2026-03-19T01:33:15.587Z",
+  "hitCount": 35,
+  "lastAccessedAt": "2026-03-19T06:07:03.136Z"
+}

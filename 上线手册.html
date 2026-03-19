@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>知识讲解AI应用部署指南</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #4CAF50;
+            margin-top: 30px;
+            border-left: 4px solid #4CAF50;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 20px;
+        }
+        p {
+            text-align: justify;
+        }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        pre {
+            background-color: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        pre code {
+            background-color: transparent;
+        }
+        ul, ol {
+            margin-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .note {
+            background-color: #FFF3CD;
+            border-left: 4px solid #FFC107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 3px;
+        }
+        .warning {
+            background-color: #F8D7DA;
+            border-left: 4px solid #DC3545;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 3px;
+        }
+        .success {
+            background-color: #D4EDDA;
+            border-left: 4px solid #28A745;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>知识讲解AI应用部署指南</h1>
+        
+        <h2>1. 服务器准备</h2>
+        
+        <h3>1.1 硬件要求</h3>
+        <ul>
+            <li>CPU: 至少 2 核</li>
+            <li>内存: 至少 4GB</li>
+            <li>存储空间: 至少 20GB</li>
+            <li>网络: 稳定的网络连接</li>
+        </ul>
+        
+        <h3>1.2 操作系统</h3>
+        <ul>
+            <li>推荐: Ubuntu 20.04 LTS 或 CentOS 7+</li>
+            <li>也支持: Debian 10+ 或其他 Linux 发行版</li>
+        </ul>
+        
+        <h2>2. 环境配置</h2>
+        
+        <h3>2.1 安装 Node.js</h3>
+        <pre><code># Ubuntu/Debian
+curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+# CentOS
+curl -fsSL https://rpm.nodesource.com/setup_20.x | sudo bash -
+sudo yum install -y nodejs</code></pre>
+        
+        <h3>2.2 安装 Git</h3>
+        <pre><code># Ubuntu/Debian
+sudo apt-get install -y git
+
+# CentOS
+sudo yum install -y git</code></pre>
+        
+        <h3>2.3 安装 PM2 (进程管理工具)</h3>
+        <pre><code>npm install -g pm2</code></pre>
+        
+        <h2>3. 项目部署</h2>
+        
+        <h3>3.1 克隆项目</h3>
+        <pre><code>cd /opt
+git clone https://github.com/your-repo/knowledge-learning-app.git
+cd knowledge-learning-app</code></pre>
+        
+        <h3>3.2 安装依赖</h3>
+        <pre><code>npm install</code></pre>
+        
+        <h3>3.3 配置环境变量</h3>
+        <p>创建 <code>.env.local</code> 文件：</p>
+        <pre><code>nano .env.local</code></pre>
+        <p>添加以下内容：</p>
+        <pre><code># AI API 配置
+# 复制此文件为 .env.local 并填入你的 API 密钥
+
+# Claude API (Anthropic)
+# 获取地址: https://console.anthropic.com/
+NEXT_PUBLIC_CLAUDE_API_KEY=your_claude_api_key_here
+
+# OpenAI API (可选，作为备选)
+# 获取地址: https://platform.openai.com/api-keys
+NEXT_PUBLIC_OPENAI_API_KEY=your_openai_api_key_here</code></pre>
+        
+        <h3>3.4 构建项目</h3>
+        <pre><code>npm run build</code></pre>
+        
+        <h2>4. 服务启动</h2>
+        
+        <h3>4.1 使用 PM2 启动服务</h3>
+        <pre><code>pm2 start npm --name "knowledge-app" -- start -p 3000</code></pre>
+        
+        <h3>4.2 设置开机自启</h3>
+        <pre><code>pm2 save
+pm2 startup</code></pre>
+        
+        <h3>4.3 查看服务状态</h3>
+        <pre><code>pm2 status</code></pre>
+        
+        <h2>5. 域名配置</h2>
+        
+        <h3>5.1 配置 Nginx 反向代理</h3>
+        <p>安装 Nginx：</p>
+        <pre><code># Ubuntu/Debian
+sudo apt-get install -y nginx
+
+# CentOS
+sudo yum install -y nginx</code></pre>
+        <p>创建 Nginx 配置文件：</p>
+        <pre><code>sudo nano /etc/nginx/sites-available/knowledge-app</code></pre>
+        <p>添加以下内容：</p>
+        <pre><code>server {
+    listen 80;
+    server_name your-domain.com;
+
+    location / {
+        proxy_pass http://localhost:3000;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+}</code></pre>
+        <p>启用配置：</p>
+        <pre><code>sudo ln -s /etc/nginx/sites-available/knowledge-app /etc/nginx/sites-enabled/
+sudo nginx -t
+sudo systemctl restart nginx</code></pre>
+        
+        <h3>5.2 配置 SSL (可选)</h3>
+        <p>使用 Let's Encrypt 获取免费 SSL 证书：</p>
+        <pre><code>sudo apt-get install -y certbot python3-certbot-nginx
+sudo certbot --nginx -d your-domain.com</code></pre>
+        
+        <h2>6. 数据管理</h2>
+        
+        <h3>6.1 数据存储位置</h3>
+        <ul>
+            <li>用户数据: <code>/opt/knowledge-learning-app/.data/users/</code></li>
+            <li>知识点数据: <code>/opt/knowledge-learning-app/.data/knowledge.json</code></li>
+            <li>缓存数据: <code>/opt/knowledge-learning-app/.cache/</code></li>
+        </ul>
+        
+        <h3>6.2 定期备份</h3>
+        <p>创建备份脚本：</p>
+        <pre><code>nano backup.sh</code></pre>
+        <p>添加以下内容：</p>
+        <pre><code>#!/bin/bash
+BACKUP_DIR="/opt/backup"
+APP_DIR="/opt/knowledge-learning-app"
+TIMESTAMP=$(date +%Y%m%d%H%M%S)
+
+mkdir -p $BACKUP_DIR
+tar -czf $BACKUP_DIR/knowledge-app-$TIMESTAMP.tar.gz $APP_DIR/.data $APP_DIR/.cache</code></pre>
+        <p>设置定时任务：</p>
+        <pre><code>crontab -e</code></pre>
+        <p>添加以下内容（每天凌晨 2 点备份）：</p>
+        <pre><code>0 2 * * * /opt/knowledge-learning-app/backup.sh</code></pre>
+        
+        <h2>7. 常见问题排查</h2>
+        
+        <h3>7.1 服务无法启动</h3>
+        <ul>
+            <li>检查端口是否被占用：<code>netstat -tulpn | grep 3000</code></li>
+            <li>检查 PM2 日志：<code>pm2 logs knowledge-app</code></li>
+        </ul>
+        
+        <h3>7.2 API 调用失败</h3>
+        <ul>
+            <li>检查 API 密钥是否正确配置</li>
+            <li>检查网络连接是否正常</li>
+            <li>检查防火墙设置</li>
+        </ul>
+        
+        <h3>7.3 页面加载缓慢</h3>
+        <ul>
+            <li>检查服务器资源使用情况：<code>top</code></li>
+            <li>考虑启用 CDN 加速</li>
+            <li>优化图片和静态资源</li>
+        </ul>
+        
+        <h2>8. 监控与维护</h2>
+        
+        <h3>8.1 监控服务状态</h3>
+        <pre><code>pm2 status
+pm2 logs knowledge-app</code></pre>
+        
+        <h3>8.2 定期更新</h3>
+        <pre><code>cd /opt/knowledge-learning-app
+git pull
+npm install
+npm run build
+pm2 restart knowledge-app</code></pre>
+        
+        <h2>9. 部署完成验证</h2>
+        <ol>
+            <li>打开浏览器访问：<code>http://your-domain.com</code></li>
+            <li>检查首页是否正常显示</li>
+            <li>尝试选择一个知识点开始学习</li>
+            <li>检查管理后台是否可以访问：<code>http://your-domain.com/admin</code></li>
+        </ol>
+        
+        <h2>10. 部署文件清单</h2>
+        <p>构建完成后，以下文件和目录将被生成：</p>
+        <ul>
+            <li><code>.next/</code> - 构建输出目录</li>
+            <li><code>package.json</code> - 项目配置和依赖</li>
+            <li><code>package-lock.json</code> - 依赖锁定文件</li>
+            <li><code>.env.local</code> - 环境变量配置</li>
+            <li><code>backup.sh</code> - 备份脚本</li>
+        </ul>
+        
+        <h2>11. 注意事项</h2>
+        <div class="note">
+            <ul>
+                <li>确保服务器防火墙已开放 80 和 443 端口</li>
+                <li>定期更新依赖包以确保安全性</li>
+                <li>备份重要数据，防止数据丢失</li>
+                <li>监控服务器资源使用情况，及时扩容</li>
+            </ul>
+        </div>
+        
+        <h2>12. 部署成功标志</h2>
+        <div class="success">
+            <p>当您看到以下输出时，说明部署成功：</p>
+            <pre><code>✓ Compiled successfully
+✓ Linting and checking validity of types    
+✓ Collecting page data    
+✓ Generating static pages
+✓ Collecting build traces    
+✓ Finalizing page optimization</code></pre>
+            <p>并且通过浏览器访问您的域名时，能够正常看到知识讲解AI的首页。</p>
+        </div>
+        
+        <div class="success">
+            <h3>祝您部署成功！</h3>
+        </div>
+    </div>
+</body>
+</html>

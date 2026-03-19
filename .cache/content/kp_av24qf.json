@@ -1,0 +1,73 @@
+{
+  "key": "kp_av24qf",
+  "knowledgePoint": "化学反应",
+  "content": {
+    "explanation": "化学反应是物质发生变化，生成新物质的过程。反应前后原子的种类和数量不变，但分子的组合方式改变。",
+    "interactiveType": "dragdrop",
+    "component": "DragDrop",
+    "props": {
+      "items": [
+        {
+          "id": "1",
+          "text": "氢气",
+          "imageUrl": "💨"
+        },
+        {
+          "id": "2",
+          "text": "氧气",
+          "imageUrl": "🌬️"
+        },
+        {
+          "id": "3",
+          "text": "水",
+          "imageUrl": "💧"
+        }
+      ],
+      "targets": [
+        {
+          "id": "reactant",
+          "text": "反应物",
+          "acceptedIds": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "product",
+          "text": "生成物",
+          "acceptedIds": [
+            "3"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "1",
+        "question": "氢气和氧气反应生成水，这个反应中水是什么？",
+        "options": [
+          {
+            "id": "A",
+            "text": "反应物",
+            "isCorrect": false
+          },
+          {
+            "id": "B",
+            "text": "生成物",
+            "isCorrect": true
+          },
+          {
+            "id": "C",
+            "text": "催化剂",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "水是氢气和氧气反应后生成的新物质，所以是生成物。"
+      }
+    ]
+  },
+  "createdAt": "2026-03-18T07:19:27.010Z",
+  "updatedAt": "2026-03-18T07:19:27.010Z",
+  "hitCount": 0,
+  "lastAccessedAt": "2026-03-18T07:19:27.010Z"
+}
