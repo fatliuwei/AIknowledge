@@ -1,16 +1,4 @@
 {
-  "apiKeys": [
-    {
-      "id": "key_1773886215364_41b7a417",
-      "name": "deepseek",
-      "model": "deepseek v3.2",
-      "baseUrl": "https://api.deepseek.com",
-      "apiKey": "sk-323208e7caf84e63996dce15de015fc8",
-      "isActive": true,
-      "usageCount": 0,
-      "createdAt": "2026-03-19T02:10:15.364Z",
-      "updatedAt": "2026-03-19T02:10:15.364Z"
-    }
-  ],
-  "updatedAt": "2026-03-19T02:10:15.364Z"
+  "apiKeys": [],
+  "updatedAt": "2026-03-20T00:00:00.000Z"
 }
